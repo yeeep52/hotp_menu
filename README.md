@@ -5,7 +5,7 @@
 
 **Discover the stories, challenges, miracles, and lessons of the prophets in the Islamic world.**
 
-[⬇️ Download on Game Jolt](https://gamejolt.com/games/hofp/1113785)
+[▶️ Play on the GameJolt](https://gamejolt.com/games/hofp/1113785)
 
 </div>
 
@@ -19,9 +19,10 @@ The game is designed around halal principles, with activities intended to comply
 
 ## Play
 
-Get the game and find the latest release on **[Game Jolt](https://gamejolt.com/games/hofp/1113785)**.
+- **Play on GameJolt:** [History of the Prophets](https://gamejolt.com/games/hofp/1113785)
+- **Download the game from GitHub Releases:** [Latest releases](https://github.com/yeeep52/hotp_menu/releases)
 
-> The Game Jolt page is the download link for the game.
+The menu can currently be downloaded for **PC only**. It supports **English** and **Russian**.
 
 ## Chapters
 
