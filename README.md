@@ -22,7 +22,7 @@ The game is designed around halal principles, with activities intended to comply
 - **Play on GameJolt:** [History of the Prophets](https://gamejolt.com/games/hofp/1113785)
 - **Download the game from GitHub Releases:** [Latest releases](https://github.com/yeeep52/hotp_menu/releases)
 
-The menu can currently be downloaded for **PC only**. It supports **English** and **Russian**.
+The menu can currently be downloaded for **Windows only**. It supports **English** and **Russian**.
 
 ## Chapters
 
